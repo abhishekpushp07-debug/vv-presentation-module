@@ -1,0 +1,1639 @@
+{
+ "name": "vv-presentation-module",
+ "version": "pkg1-20261227-b5d396e",
+ "commit": "b5d396e",
+ "files": [
+  {
+   "path": "vv-presentation-module/CHANGELOG.md",
+   "sha256": "7eaa8dc99bbfc2e261f06971f46d9496c960f277aa6bf98d33ed6fbecaeb40d7",
+   "bytes": 222,
+   "source": null
+  },
+  {
+   "path": "vv-presentation-module/LICENSE",
+   "sha256": "52410894f48d0c63c3693e9fc9e3daf2840b231c21953d9ab51d6e0069908aba",
+   "bytes": 162,
+   "source": null
+  },
+  {
+   "path": "vv-presentation-module/README.md",
+   "sha256": "596b69ba90f585ffe6381e0a233283e8ed042ed63457490e97a80245ccff4212",
+   "bytes": 4648,
+   "source": "scripts/pkg1_docs/README.md"
+  },
+  {
+   "path": "vv-presentation-module/api/README.md",
+   "sha256": "eaa98d6feaf28dbc13b7bc593ec1085ec90c9e13e6d2297da14bbf80a42749d2",
+   "bytes": 89819,
+   "source": null
+  },
+  {
+   "path": "vv-presentation-module/api/openapi.json",
+   "sha256": "c62f5dea80df7b3075479866ebb916e303b2a0a4569fade21293b49729be4ec1",
+   "bytes": 778012,
+   "source": null
+  },
+  {
+   "path": "vv-presentation-module/code/backend/book1.py",
+   "sha256": "fc7ab752e49762c5fbf734b5eda1bb5265f7386c89765f3235a0d5b97fdbec29",
+   "bytes": 12818,
+   "source": "backend/book1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/book1_pdf.py",
+   "sha256": "a407225f05971de0709a4b2814148c4cf4108f900550d925b7db39e1102909e8",
+   "bytes": 19266,
+   "source": "backend/book1_pdf.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/book2.py",
+   "sha256": "5b163ad933936e10618911d693b2d167808387a23efd5261ca98d99865b53333",
+   "bytes": 20702,
+   "source": "backend/book2.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/card1.py",
+   "sha256": "c889cf557ebcec2cc3c1932dde9caccd0e0d4fd5098a271530433ee20a6c9f28",
+   "bytes": 27175,
+   "source": "backend/card1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/cardmove.py",
+   "sha256": "f0528ede578cf5dabacc529634d072598a121d3765290514982b189030bb7e79",
+   "bytes": 9307,
+   "source": "backend/cardmove.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/cat1.py",
+   "sha256": "00cb2d38c3a2f2533b7a0081d04403ae997fac45b70736e7382b88511553e8a7",
+   "bytes": 41036,
+   "source": "backend/cat1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/copy1.py",
+   "sha256": "14d1e485a95b286d9b90cf52422664f9f0163db5653b3ce795a6ef7a6c39a7ac",
+   "bytes": 37951,
+   "source": "backend/copy1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/core.py",
+   "sha256": "0c3bf5d88407f31d9dce213d9a1f3926930734b412b435d5b28c568334f6071a",
+   "bytes": 6404,
+   "source": "backend/core.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/design3.py",
+   "sha256": "ba9c880fbb67c879ba63a3db7918ac721905ecf4191911a0760594d2257142fd",
+   "bytes": 17917,
+   "source": "backend/design3.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/design3_pdf.py",
+   "sha256": "d2bcff86353d35191ef1a37385be612bbbd976f1af91f16f792edd373bcac7e6",
+   "bytes": 23007,
+   "source": "backend/design3_pdf.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/designs.py",
+   "sha256": "5126e88daaf981e9943fcf1fc611eae7678ac6cb88a440fd3ed20385479179bd",
+   "bytes": 30094,
+   "source": "backend/designs.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/designs_briefs.py",
+   "sha256": "069a8bcac28c1546fca16ad16c4f931d6d1af3ad7bb723448ffbe37c03faa201",
+   "bytes": 19522,
+   "source": "backend/designs_briefs.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/drm1.py",
+   "sha256": "d44e863c4ce6a6baa17d631993dcf55572f070bff0c6e05c5ed05425a6bbcfd7",
+   "bytes": 37404,
+   "source": "backend/drm1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/eng0_fit.py",
+   "sha256": "b52601ab30670412f72902c5e94f9c490b1840e1d70d01e5c012e664e18bee42",
+   "bytes": 48366,
+   "source": "backend/eng0_fit.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/families.py",
+   "sha256": "afe0a2f6680b2d94b4e688e202d8c186117cdf2629b733f39ab3a5b5fc75a109",
+   "bytes": 51190,
+   "source": "backend/families.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/fit.py",
+   "sha256": "0b47eb7ff15cb9a7d964f8292884db094ef8cb2d1258e275e56e792553535377",
+   "bytes": 52151,
+   "source": "backend/fit.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/fix1.py",
+   "sha256": "868ffdf039e6b49faa838e6691e57a03517669478de6b816a0d59efa42f440b2",
+   "bytes": 6332,
+   "source": "backend/fix1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/fm1.py",
+   "sha256": "01fdd9f01061a2054466727c99ed8b4256d9fcda8744c8400d3bf2d06baafcde",
+   "bytes": 29258,
+   "source": "backend/fm1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/gal1.py",
+   "sha256": "3cc06ff08575e818920388f4fccd373fe34bb00b644cf71631f16483e09bf41c",
+   "bytes": 31311,
+   "source": "backend/gal1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/gal2.py",
+   "sha256": "1889bff3e866f793d7638e38164c9031c41638b25e6bfb804ef2c82a9ab0650d",
+   "bytes": 4313,
+   "source": "backend/gal2.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/hj1.py",
+   "sha256": "40bd960751cce3699011ce2a38da8d40083a289a81b56398c2ccb0c222158c1e",
+   "bytes": 42249,
+   "source": "backend/hj1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/hj2.py",
+   "sha256": "3fd32078d946aca01f6cc29cf41a3ccbe475b9258ff057383fa029b11b8ab646",
+   "bytes": 22875,
+   "source": "backend/hj2.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/hj2_bundle.py",
+   "sha256": "be2458b66694c7d95f7e7724a3261141aec80bfae9f5d1deaff31da424f3168b",
+   "bytes": 8505,
+   "source": "backend/hj2_bundle.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/hj2b.py",
+   "sha256": "aa4bffa81ea39c16abc88bb5036a274ec967325ec4ee3796c89c2192323354ba",
+   "bytes": 3909,
+   "source": "backend/hj2b.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/hj3.py",
+   "sha256": "9722d69399a59b4aa00902fdc44087e4d5caeb1a57af26f95bddcc663450b3f7",
+   "bytes": 12452,
+   "source": "backend/hj3.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/hj4.py",
+   "sha256": "24e77839929da147e900955329222614bcd10f95afccf2bcc5e8fe2ea3be5788",
+   "bytes": 26182,
+   "source": "backend/hj4.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/hrt1.py",
+   "sha256": "94c01e3a0176d81599eca3bcf77edb08dbf597b4da4b30f0c112ac56dc5f38ab",
+   "bytes": 14203,
+   "source": "backend/hrt1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/importers/__init__.py",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "source": "backend/importers/__init__.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/importers/legacy.py",
+   "sha256": "d56fc5bb74b8ea6b0cedc86ffb47dc7cbe76a57baf2107118b58a5e0577d2742",
+   "bytes": 19885,
+   "source": "backend/importers/legacy.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/ind2.py",
+   "sha256": "61db44603a0aa7bf96b5cb3bcbf95271dbecb5c957b74c7c1c6796bc417c6aff",
+   "bytes": 7829,
+   "source": "backend/ind2.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/ind4.py",
+   "sha256": "ec51aaba3e3d292418d4603143207d27169f1491f488b1c2bcacf982fabff0b9",
+   "bytes": 14958,
+   "source": "backend/ind4.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/insp1.py",
+   "sha256": "45103f5808303d269ddfe87f29839ce065301bde3c242408ec419abdfa610f76",
+   "bytes": 10302,
+   "source": "backend/insp1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/insp2.py",
+   "sha256": "283c63198826a8a965a6c22482525078f39723cd343e25872a96a6308f3ed213",
+   "bytes": 994,
+   "source": "backend/insp2.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/insp6.py",
+   "sha256": "65db66f032cf9b0d594f33905d25d1cdd929261352a52b5144dccf845bfe64db",
+   "bytes": 2035,
+   "source": "backend/insp6.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/live1.py",
+   "sha256": "41048bad4e2b39efb18336e44d11b29fa4425a8b51fbe5fbd1dd7bf3090715a2",
+   "bytes": 15344,
+   "source": "backend/live1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/lookfilm.py",
+   "sha256": "75dd10bb4430e0987807b035967afed8b3821b0e517baaf28ea4caebba30433b",
+   "bytes": 22844,
+   "source": "backend/lookfilm.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/looks.py",
+   "sha256": "2efcb4b57d0cdd79a69521a91cecc214c321987c434fbd10b0a127488835c68c",
+   "bytes": 53573,
+   "source": "backend/looks.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/main.py",
+   "sha256": "7f3a57c9213b966ae63fc43cab91a921f123b506f3cf81925c9c610f3628d6e7",
+   "bytes": 10347,
+   "source": null
+  },
+  {
+   "path": "vv-presentation-module/code/backend/mas1.py",
+   "sha256": "4f9f96432b2c27d3e3f86b9cde343eff3951be4447e93c04fe01ba715227a14f",
+   "bytes": 26155,
+   "source": "backend/mas1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/media.py",
+   "sha256": "73a85c68cf8810e6a9538c568f74776bfdb3533d6a70d01915e37fc91f7562fc",
+   "bytes": 9020,
+   "source": "backend/media.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/meet3.py",
+   "sha256": "1c5053e2e9e23f5a6b75f54ee23311d215afe90f566f707511259069544e64ef",
+   "bytes": 8753,
+   "source": "backend/meet3.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/meetings.py",
+   "sha256": "e87089bf01a9fefdf5362da7c35a3248f70ff9af8d0cfb99669c56181e3fb71f",
+   "bytes": 29685,
+   "source": "backend/meetings.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/mod1.py",
+   "sha256": "30dce5a679b05ba85be391c822302fd214652e84b811dc6e6d7cd44d0d9f06be",
+   "bytes": 23047,
+   "source": "backend/mod1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/moods.py",
+   "sha256": "cd5dbe551e954596b18f42f515136d34d13820436b2bfb7ebab95d16b8cfadd0",
+   "bytes": 15150,
+   "source": "backend/moods.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/note1.py",
+   "sha256": "498df21eb1368f46be1a717bff803558abe9ca2433a67bf559c37614d1beb180",
+   "bytes": 7852,
+   "source": "backend/note1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/note2.py",
+   "sha256": "9f34d8f03940e2b3a4d768b88884b4640ca1050beb1c1ba6ba134296941dc7e7",
+   "bytes": 9126,
+   "source": "backend/note2.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/packages.py",
+   "sha256": "0eaa98cf242efc67e4425866b569dea624931df0f6f2a3f4c48adecbd70e4f42",
+   "bytes": 37148,
+   "source": "backend/packages.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/paid_ai.py",
+   "sha256": "87bc12cd5fbfc168f354d0b47d47a3fd26a4e846b815a993eb59190c555ed69a",
+   "bytes": 4025,
+   "source": "backend/paid_ai.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/pat1.py",
+   "sha256": "65252ef3ef186af569a2a57b65b1cbf99de3bd7805c35494d0201abc9d5628d4",
+   "bytes": 17976,
+   "source": "backend/pat1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/pdf1.py",
+   "sha256": "24d1beef31c023c0e0874572e26fcfe2246e27b7bae7f61841b64f17eb1ebea8",
+   "bytes": 13915,
+   "source": "backend/pdf1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/pdf1_filters.py",
+   "sha256": "86ad802ae0eed99e95340bf3dddadf1f932310081e625b050819a36ff074e0e5",
+   "bytes": 2246,
+   "source": "backend/pdf1_filters.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/pdf2.py",
+   "sha256": "81ea905d87fde3c024e9eb4aa7a76a155ba78c886ab421e92887996e01d44cda",
+   "bytes": 23582,
+   "source": "backend/pdf2.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/pdf2_ai.py",
+   "sha256": "0ba123589605de0d661819ef0f5c38fa22d7d8836f14dbc930bbfca9df329cbf",
+   "bytes": 9537,
+   "source": "backend/pdf2_ai.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/pdf2_text.py",
+   "sha256": "8624b51bf7e4a2dad7516fc1f471b73c1e6224886bc33137b81402ad8b9ac9e0",
+   "bytes": 11598,
+   "source": "backend/pdf2_text.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/pdf3_free.py",
+   "sha256": "24f495409429389ba3bb0f989132eda655ec1248de184745270d214b2f2d0293",
+   "bytes": 9661,
+   "source": "backend/pdf3_free.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/pdf3_vision.py",
+   "sha256": "2d9b258e5fe71181feea06c400c32d2725e352770f68ba7a9a2a4b0c15eff633",
+   "bytes": 12019,
+   "source": "backend/pdf3_vision.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/pictures.py",
+   "sha256": "b194222c986bbc1516ef55a49ddefcb9faac0a7fb679a1950da5f19194922de8",
+   "bytes": 29135,
+   "source": "backend/pictures.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/pictures_sources.py",
+   "sha256": "26f8cbef299f948d25e7680abb7e8c321fa5f0449c62264f65cd1f2434df4918",
+   "bytes": 11213,
+   "source": "backend/pictures_sources.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/pictures_taxonomy.py",
+   "sha256": "71706a4bdfc5d476b66a5f39ad06ff11a600efc9686d1c961a99a39e625280c0",
+   "bytes": 11567,
+   "source": "backend/pictures_taxonomy.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/pinterest_src.py",
+   "sha256": "157fa120de8d92771b5e2b8c17ac410bc874b9e9694106eae32118534e2c258f",
+   "bytes": 10867,
+   "source": "backend/pinterest_src.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/pool1.py",
+   "sha256": "de3c706dbc5c53864522f799e52e0357b6a3301978bf652a941ad0b276eaf9de",
+   "bytes": 22982,
+   "source": "backend/pool1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/pre4.py",
+   "sha256": "06ba39bcc9dfcbcd74cad8ab7ec45f4fb72c60c3963f8e44f3a17ae52c4fddae",
+   "bytes": 22062,
+   "source": "backend/pre4.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/pre5.py",
+   "sha256": "dbdc03e7ffd5edfeb2fea428a9adbec4082ba8da56a7d532c5a3a78b242c5bf8",
+   "bytes": 28041,
+   "source": "backend/pre5.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/pres2.py",
+   "sha256": "c5996c6113ed56b429641dcc37452715e50340d96aa3d0ab7c891e9c7c8ef9de",
+   "bytes": 13778,
+   "source": "backend/pres2.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/pres3.py",
+   "sha256": "f5e054dd995f367ddd410b44bd4ccd22a7d30445f60612a1471441c571be5d06",
+   "bytes": 22835,
+   "source": "backend/pres3.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/pres4.py",
+   "sha256": "43d81746aab29e61bd98d37e19bae88ce93241483cd1d39aead5a928f222e488",
+   "bytes": 6729,
+   "source": "backend/pres4.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/present2.py",
+   "sha256": "c107ccd5cd7109b31ae7e5cf93a0c9fa716ee363fe5ab431deb3f2770362bbfb",
+   "bytes": 5003,
+   "source": "backend/present2.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/pricing.py",
+   "sha256": "c43f487958dd337114830f24c1d03d8fe78dc7e1a3e144377b706254ac4c9ba6",
+   "bytes": 30033,
+   "source": "backend/pricing.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/prod1.py",
+   "sha256": "427456283e6358937f6a03a33a5bfbaa66cb753f3a05e05dc62f8cd6de862ccb",
+   "bytes": 27406,
+   "source": "backend/prod1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/public_site.py",
+   "sha256": "33222e9bc9195d18799d0e2de9e828410540204f8abf03ff89b192b5ca79558c",
+   "bytes": 40641,
+   "source": "backend/public_site.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/requirements.txt",
+   "sha256": "0ca8a9b343994b1a8cae81b29c8e3f5e3c38fe4ee3d7e6f33a66145cdbfed1ad",
+   "bytes": 336,
+   "source": null
+  },
+  {
+   "path": "vv-presentation-module/code/backend/rights.py",
+   "sha256": "977389a9bc4e9c7e13e33e242983a67646fa0adb1ac0a3308d1450f63b3a30b3",
+   "bytes": 7220,
+   "source": "backend/rights.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/roomplan.py",
+   "sha256": "6b28ed86125ca52f172529123671d93861719e5c2fac5caac723ef1a319b3dfb",
+   "bytes": 29570,
+   "source": "backend/roomplan.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/routes_calc.py",
+   "sha256": "7f68da00147306d831620f8e665e79d6fcf2e0da96fb51b8b144bc326e7bbfa6",
+   "bytes": 20641,
+   "source": "backend/routes_calc.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/routes_library.py",
+   "sha256": "b6a09b2ffb52dfc8a55acf3df87630be221eb0d64d08cf95498222304b31f7e5",
+   "bytes": 7659,
+   "source": "backend/routes_library.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/routes_staff.py",
+   "sha256": "66b8d562415853d16dcb837a4334be750aafe16e7fb228d0c1e0778f394d80d4",
+   "bytes": 11255,
+   "source": "backend/routes_staff.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/routes_studio.py",
+   "sha256": "21b842ed2f200ee64c32425c80e1ca7ba18a0b0749ab881f12371c89b0ba0348",
+   "bytes": 36896,
+   "source": "backend/routes_studio.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/seed.py",
+   "sha256": "7541dc8732b0aa54e84fe5e0f32faf029e7aef7d6338e4f06b42c99a937e2b4d",
+   "bytes": 10783,
+   "source": "backend/seed.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/selection.py",
+   "sha256": "5fc06cd46740da1c3cb5f4cba527af218f37c3179ffc3a10cff88b04caa8ca74",
+   "bytes": 32916,
+   "source": "backend/selection.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/selprice.py",
+   "sha256": "b50ea4254aec04dd7d87b4e9a813a678ebe5d986cefb11233e44acf472844b89",
+   "bytes": 23961,
+   "source": "backend/selprice.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/selreview.py",
+   "sha256": "ba49a8bf7a85d6c8ebb9ce7682b1785cec1692403bfea315fcbd14a17daa18b7",
+   "bytes": 22321,
+   "source": "backend/selreview.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/share.py",
+   "sha256": "c9578df1457cb970680e3ed4f062769071b702d8f074428d3d3d8c04a4c26f76",
+   "bytes": 9081,
+   "source": "backend/share.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/sim1.py",
+   "sha256": "ea450ab8177a45b16436ae8538894426e84979b9cfc74da62eef40781b4ec466",
+   "bytes": 22869,
+   "source": "backend/sim1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/sites.py",
+   "sha256": "bc51b8e8fa759e06a88adeb5f6f365dd4bfb2d0258cc2f2e6980a8e22fa15646",
+   "bytes": 20978,
+   "source": "backend/sites.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/societies.py",
+   "sha256": "b8831eb9b3f78cfbe94883eb081ec7f24ec69c908b8fac3cd20bd9468a741042",
+   "bytes": 14720,
+   "source": "backend/societies.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/spec1.py",
+   "sha256": "de5123dcf6c27f1cfe08c3acc4fefdd376bafcb329ecb8934a28ac07742592da",
+   "bytes": 18402,
+   "source": "backend/spec1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/storage.py",
+   "sha256": "440f7da71b4114f63e6e40d11c51aa43d6e92e5e62dd25635a21208b145edaca",
+   "bytes": 4240,
+   "source": "backend/storage.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/supa1.py",
+   "sha256": "bfe08164e54cf6bb6ba5b42638173c9203408d5e4346bef4b24ea8293b6ed16a",
+   "bytes": 29879,
+   "source": "backend/supa1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/taxonomy.py",
+   "sha256": "ce11ff2099ebf8e8353445cefeeb123e8112200b8027f61dabf27870716b99fd",
+   "bytes": 12677,
+   "source": "backend/taxonomy.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/tour1.py",
+   "sha256": "8f3ae14d944df83b6d08c36fa282c0531d12315dcce6fec97ddc42cde6f2b976",
+   "bytes": 2053,
+   "source": "backend/tour1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/twg.py",
+   "sha256": "f9c3d7a1cdfb067b4d64e153585de9a131aa9e46052f6a2147e2e9a88e7bffdb",
+   "bytes": 2875,
+   "source": "backend/twg.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/vb1.py",
+   "sha256": "bb3304514487ee9db3763d7b8eb9cad6b05cb57537fdf1f96ff0553a7309d05a",
+   "bytes": 28422,
+   "source": "backend/vb1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/vb2.py",
+   "sha256": "983ab5215d2ea01f84f316719b19f3a6c21ae48c676c88edf26af8258f4cb556",
+   "bytes": 14306,
+   "source": "backend/vb2.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/vibe1.py",
+   "sha256": "fa59beca090ce2d27593667840a94ee01f126b5c892574a1f11b4c5bd69149be",
+   "bytes": 9712,
+   "source": "backend/vibe1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/vv1.py",
+   "sha256": "e7ae867bd021ac1c7656f839e4b3942ccb1b633e1e1139c5412d737b239d33ba",
+   "bytes": 27978,
+   "source": "backend/vv1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/vvc1.py",
+   "sha256": "ff6ef85a75e7eba66e36edd0299bf02c8ca7830b0024cd9743ab392b21f8880b",
+   "bytes": 28205,
+   "source": "backend/vvc1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/vvc2.py",
+   "sha256": "8b7663bab6cbda5770077bfe48d91521e91340b8518a96295300a70108b60d54",
+   "bytes": 13550,
+   "source": "backend/vvc2.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/woa.py",
+   "sha256": "89dac97584e2094393d4c817b9cca00684fc0561284fe6108722999762113a73",
+   "bytes": 16054,
+   "source": "backend/woa.py"
+  },
+  {
+   "path": "vv-presentation-module/code/backend/woa_lib1.py",
+   "sha256": "2db27632a594170c689a5a1319c772387c1015a42bd6c8b64d84309b7d6ad823",
+   "bytes": 11752,
+   "source": "backend/woa_lib1.py"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/package.json",
+   "sha256": "6727d6c95e659ef117b40f0cbc1355cb669c2b7735f27273ba0843deb6186d87",
+   "bytes": 769,
+   "source": null
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/postcss.config.js",
+   "sha256": "251ecddd4672c9cf467547e3dc535de00ad2129df26e7e7ae728fa4e5ac45fc5",
+   "bytes": 82,
+   "source": "frontend/postcss.config.js"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/BrandLogo.jsx",
+   "sha256": "eccbb5ed03aa867803fa4b95c09af39dd6df191dc20273e70987d497d484d6ab",
+   "bytes": 2374,
+   "source": "frontend/src/components/BrandLogo.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/FilmStage.jsx",
+   "sha256": "45c7aba12e13609300372e2d0e0c3422718962d4840f6637f50fd78be61d030e",
+   "bytes": 6500,
+   "source": "frontend/src/components/FilmStage.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/FtIn.jsx",
+   "sha256": "852929f7663ff1e397d4727bcf5971d1d451c75b87522e05b5635b6154a37d7c",
+   "bytes": 1819,
+   "source": "frontend/src/components/FtIn.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/LookFilm.jsx",
+   "sha256": "861a16bdf9860c7724d57af54d5debf37728d661570e097e1fa9059ff6afeb9d",
+   "bytes": 7100,
+   "source": "frontend/src/components/LookFilm.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/SafeImg.jsx",
+   "sha256": "39903a774c5967d0d35fb08b05d7cadcac486e5f002d9274798777de1e7af32c",
+   "bytes": 4830,
+   "source": "frontend/src/components/SafeImg.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/TrashButton.jsx",
+   "sha256": "49f56607b0080a913c3c49137b287996a672d9d2e05392428a97b4a4d421eb45",
+   "bytes": 2284,
+   "source": "frontend/src/components/TrashButton.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/cus/ConfirmedSelections.jsx",
+   "sha256": "b5daa7b60bd4faa007015316bb0ec25c24360b93314035cfba20515a58cbc96f",
+   "bytes": 6508,
+   "source": "frontend/src/components/cus/ConfirmedSelections.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/cus/NotesGroups.jsx",
+   "sha256": "3be809bbcc6d78497842d6d860914c1c7e4c4e9132871b59a93474133c83fd13",
+   "bytes": 1897,
+   "source": "frontend/src/components/cus/NotesGroups.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/fit.jsx",
+   "sha256": "c2ba60fe5f1398d42393e3db8aff6d9e25bec20fcbe5841e87578df93b789c09",
+   "bytes": 2814,
+   "source": "frontend/src/components/fit.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/fm1/Walkthrough.jsx",
+   "sha256": "8a2ef4b6c38b0ee7c3aa92190dac8c2493bb0e5dbbb665c9aaf7525968d9571d",
+   "bytes": 10681,
+   "source": "frontend/src/components/fm1/Walkthrough.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/glass.jsx",
+   "sha256": "0d3def0bc870f84550e7f605834c84944e6585c995032a80a4f26925cfd99721",
+   "bytes": 7778,
+   "source": "frontend/src/components/glass.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/kit.jsx",
+   "sha256": "d8681e7139888a47759bacdf404845a3204ab750c136857d46dd033f98e2237e",
+   "bytes": 10869,
+   "source": "frontend/src/components/kit.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/meeting/ChapterBar.jsx",
+   "sha256": "dc81fae660853d827c2d1bf196fe826c1fd88bf9e062268fc12d7b8a9f3f7517",
+   "bytes": 2013,
+   "source": "frontend/src/components/meeting/ChapterBar.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/meeting/Cinema.jsx",
+   "sha256": "b25d5bc028fce94e871e8c3a02b114e056b137fa2815331de58de68a0396e492",
+   "bytes": 2144,
+   "source": "frontend/src/components/meeting/Cinema.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/meeting/FlatFinder.jsx",
+   "sha256": "ea846ce83399271d211b46e7ac1d520a97761d674aea6af76697fc5fe744b752",
+   "bytes": 4367,
+   "source": "frontend/src/components/meeting/FlatFinder.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/meeting/ShareNote.jsx",
+   "sha256": "7590bf7ab7a238b41b4886758e4125615406788f896aec63f57f6dec389a7a3a",
+   "bytes": 4592,
+   "source": "frontend/src/components/meeting/ShareNote.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/meeting/StaffMenu.jsx",
+   "sha256": "4d8d6f219299907bda6dae2870d58238c6d5f367281dec59aac08c45d9b8eaeb",
+   "bytes": 3122,
+   "source": "frontend/src/components/meeting/StaffMenu.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/meeting/WelcomeTableau.jsx",
+   "sha256": "37bbf4acd81800f1ebf7fd92c8f4dbfde71bb7b4e886250d8bda232c3be7b830",
+   "bytes": 2127,
+   "source": "frontend/src/components/meeting/WelcomeTableau.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/pdf1/CropDialog.jsx",
+   "sha256": "c3d0c6854a86e834d1d214ac5b3235a971590312dac7041d29d68e20aace4084",
+   "bytes": 2648,
+   "source": "frontend/src/components/pdf1/CropDialog.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/space/Space.jsx",
+   "sha256": "b1f5a358b04f74c445db7d8b7160b8d23b259a17a39c52b2ca13edaf5ccfd538",
+   "bytes": 2821,
+   "source": "frontend/src/components/space/Space.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/spec1/TagSelects.jsx",
+   "sha256": "8f713e6d4707f5108e5c670c4664edba4247ac1808890da4600108d9ef6c3839",
+   "bytes": 2330,
+   "source": "frontend/src/components/spec1/TagSelects.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/ui/alert-dialog.jsx",
+   "sha256": "d3e31f80ca8311dd54455088db4e337c848cdd229513b5450060d2d3997897f2",
+   "bytes": 3476,
+   "source": "frontend/src/components/ui/alert-dialog.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/ui/dialog.jsx",
+   "sha256": "ddef6d0d3d146ae207d4fa3701c79ab1d74c8ff98338f8753360c24496ab5295",
+   "bytes": 3285,
+   "source": "frontend/src/components/ui/dialog.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/ui/dropdown-menu.jsx",
+   "sha256": "cbc153dda26fd34a196bffd5cd2f056798c08c46174ee45862da90b248f7aa1d",
+   "bytes": 6345,
+   "source": "frontend/src/components/ui/dropdown-menu.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/ui/input.jsx",
+   "sha256": "7c9f0c756530ae1dbe3b1424f09e32e3f54323826b2f2d817b13c865f96309ad",
+   "bytes": 688,
+   "source": "frontend/src/components/ui/input.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/ui/popover.jsx",
+   "sha256": "d85117f748991afb0bfa60856441ca68883720a4a0eca3b1bd82a6fd685b87b0",
+   "bytes": 1216,
+   "source": "frontend/src/components/ui/popover.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/ui/select.jsx",
+   "sha256": "ce8fc0afd10942d8c9466538035d4e4885af55320e465ede930fcdfb0672eaa2",
+   "bytes": 4769,
+   "source": "frontend/src/components/ui/select.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/ui/sheet.jsx",
+   "sha256": "28c2a96addfcbc0b2f1347ea4d3cbb3478489b5636342eeb261fcd95f98bd8f7",
+   "bytes": 3561,
+   "source": "frontend/src/components/ui/sheet.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/ui/switch.jsx",
+   "sha256": "880e95637cc1d90ef4476f79114afd2fa7b5f6e5da1f49a70e0efc1f84aa0c8a",
+   "bytes": 1025,
+   "source": "frontend/src/components/ui/switch.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/viewer/Viewer.jsx",
+   "sha256": "ad4794d8ce4dad0af48a4c792d9ff1260059b82f1c2d36d86f26b8f9894860da",
+   "bytes": 2653,
+   "source": "frontend/src/components/viewer/Viewer.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/components/viewer/ViewerDialog.jsx",
+   "sha256": "f456bb994f2e8f69968665ec80953b9c0c0e2069f846b892382395c1f2821636",
+   "bytes": 9079,
+   "source": "frontend/src/components/viewer/ViewerDialog.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/index.css",
+   "sha256": "98058e8e79a9bae63311a5fd0bf29105604affe0bbf89411712d537692fb15f8",
+   "bytes": 11971,
+   "source": "frontend/src/index.css"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/lib/api.js",
+   "sha256": "75cc2bacfc83507a871a78bc7f566252ad9e18e79dadfe4553477dd8af8d48cc",
+   "bytes": 2463,
+   "source": "frontend/src/lib/api.js"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/lib/auth.jsx",
+   "sha256": "cf47285f46a3098172a49b700bb11552e41d7895ff377e118d71afcf3856b54a",
+   "bytes": 2451,
+   "source": "frontend/src/lib/auth.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/lib/calc.js",
+   "sha256": "c0a63288215dfd66b93797ba3bf8e5af7a70042c2ff74a67dba2f18d4e186200",
+   "bytes": 4373,
+   "source": "frontend/src/lib/calc.js"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/lib/catsearch.js",
+   "sha256": "4f68c5819edbec7a77bd370d1f6f1ec17dafd8b6e349c0d1f13cce95c6b000ee",
+   "bytes": 3080,
+   "source": "frontend/src/lib/catsearch.js"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/lib/ftin.js",
+   "sha256": "f7a3f65a9b10d04a5a1395a22c586f685f053127448b9e7e2cbab57ce0facd78",
+   "bytes": 610,
+   "source": "frontend/src/lib/ftin.js"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/lib/imageCache.js",
+   "sha256": "40fae8e785b8e8f43f1d10518b0c7f3e09d49ee3f91e2bc11d53fe1577211550",
+   "bytes": 1612,
+   "source": "frontend/src/lib/imageCache.js"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/lib/lg.js",
+   "sha256": "8bf3da017f4b2e68e7f276eb9f14326ffbf7a271b58f0fa0dd7ad2766e9095e4",
+   "bytes": 4285,
+   "source": "frontend/src/lib/lg.js"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/lib/utils.js",
+   "sha256": "5ba0ae526d768600bbfb4a4d345c47f6208cb941adbf456de80804a4cf938350",
+   "bytes": 137,
+   "source": "frontend/src/lib/utils.js"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/Boards.jsx",
+   "sha256": "a146179bb2b3c0967c08b662488ce9dfe41c1332ac95df991765f4dac94c43b3",
+   "bytes": 2523,
+   "source": "frontend/src/pages/Boards.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/book1/BookChapter.jsx",
+   "sha256": "325cd42878c0893ab183f603ddd685ee062939c4d0a6bf523d128b8fe46ffeae",
+   "bytes": 2668,
+   "source": "frontend/src/pages/book1/BookChapter.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/book1/BookPage.jsx",
+   "sha256": "e6081d1281f9b1ac663ddf1f08fbb8dc484665dffa9262b4fb7892e2f4a654e1",
+   "bytes": 10377,
+   "source": "frontend/src/pages/book1/BookPage.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/book1/BookReader.jsx",
+   "sha256": "4cec803b9346182971aba675fd098bae66c9286431f25a2a7bb8e9829863a275",
+   "bytes": 4898,
+   "source": "frontend/src/pages/book1/BookReader.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/hj1/BundlePanel.jsx",
+   "sha256": "c3c9b193a472318ed11e499b8e3b19085a27e7d2c566573a1da892b1f1c453a9",
+   "bytes": 2487,
+   "source": "frontend/src/pages/hj1/BundlePanel.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/hj1/HomeJewels.jsx",
+   "sha256": "083da5ef2ff7619a57443697f840ad5e0d6993c3b51a898118497fee24cf28ff",
+   "bytes": 8907,
+   "source": "frontend/src/pages/hj1/HomeJewels.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/hj1/Jewel.jsx",
+   "sha256": "7beb9bb970c333a71815119a57c54a8513f0e942e069294b7484c9b1687e24d4",
+   "bytes": 4599,
+   "source": "frontend/src/pages/hj1/Jewel.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/hj1/curate.jsx",
+   "sha256": "aa71f11bdc99bb9a8e12d9c44909ee0383d057d41c69fecfc2d95f71eb5b8b59",
+   "bytes": 7440,
+   "source": "frontend/src/pages/hj1/curate.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/hj1/parts.jsx",
+   "sha256": "72c67a5fb00f85f7ed8932bec7a50599893c398fe86e59f2c47cae9af78aab80",
+   "bytes": 4836,
+   "source": "frontend/src/pages/hj1/parts.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/hj4/MyUploads.jsx",
+   "sha256": "37a18d6d37217726f25adf3dd8e2fe1da972c8ac0fc222bdfb35b9b84c5e5c6b",
+   "bytes": 5079,
+   "source": "frontend/src/pages/hj4/MyUploads.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/hj4/PdfReview.jsx",
+   "sha256": "f31feec506d7c0053e4592f03002e4089634c4b883bb158b08ff94409ffbab39",
+   "bytes": 5944,
+   "source": "frontend/src/pages/hj4/PdfReview.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/hj4/Pictures.jsx",
+   "sha256": "0ab515569ce98824361c541e4757c7f5685f8140b0cd71bcc6bfb28474ad6985",
+   "bytes": 7084,
+   "source": "frontend/src/pages/hj4/Pictures.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/hj4/Upload.jsx",
+   "sha256": "698ec8b6b26de42863a3a84cbb906b455f0eb0a2f5308c9f2c59b7b29646453d",
+   "bytes": 4923,
+   "source": "frontend/src/pages/hj4/Upload.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/hj4/chips.jsx",
+   "sha256": "f53424e2df6ae9ea1235f148545de62037a64dfbcb93dd3ba2055b84f9d25ff5",
+   "bytes": 2773,
+   "source": "frontend/src/pages/hj4/chips.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/hj5/FromPinterest.jsx",
+   "sha256": "dfafbd7d8d12c4073fda869278c5ed3c78b796b77686f007caad44fa8fc932b3",
+   "bytes": 4589,
+   "source": "frontend/src/pages/hj5/FromPinterest.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/id1/common.jsx",
+   "sha256": "3a434e240d14b6ee653a0e799fbf02794aade6e01ec3dc0b048127e8a71a5784",
+   "bytes": 3890,
+   "source": "frontend/src/pages/id1/common.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/insp1/BoardGallery.jsx",
+   "sha256": "04dad3195ff02391b07b28308cbc043009f600f9cf5c38d9727cba4bdf774222",
+   "bytes": 8718,
+   "source": "frontend/src/pages/insp1/BoardGallery.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/insp1/BoardViewer.jsx",
+   "sha256": "ea04a32f0f92cfb0583994b36842392d2868ef768332d5f0e65d11a5bd2fff01",
+   "bytes": 6171,
+   "source": "frontend/src/pages/insp1/BoardViewer.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/insp1/CardActions.jsx",
+   "sha256": "e100af8953e357e05d60e945e7076555e5aa6873281ed461addff427e6f2bcae",
+   "bytes": 6806,
+   "source": "frontend/src/pages/insp1/CardActions.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/insp1/InspirationBoards.jsx",
+   "sha256": "2454ee5db5f62e7dea94e7065b2ad696ede38f32cf64dd0d8dcdb60573b39ce5",
+   "bytes": 1745,
+   "source": "frontend/src/pages/insp1/InspirationBoards.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/insp1/PresentInspiration.jsx",
+   "sha256": "5103eefb6ddaf1cd1ff79203c475c901cbb4ee3f3895906aa9891969c1374749",
+   "bytes": 2236,
+   "source": "frontend/src/pages/insp1/PresentInspiration.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/insp2/InspirationChapter.jsx",
+   "sha256": "3bf10717e2109246edc72490c6aa5c4142b3d0c7355da3e4d419b40506f50c72",
+   "bytes": 4543,
+   "source": "frontend/src/pages/insp2/InspirationChapter.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/insp2/SpecViewer.jsx",
+   "sha256": "5f334fdffc514faa8cd3b2f60807bd1447c041912e5a3c1e31e5051cded713aa",
+   "bytes": 9362,
+   "source": "frontend/src/pages/insp2/SpecViewer.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/insp2/SpecificTab.jsx",
+   "sha256": "946136ee9065772ee22afff5bfc54057a66e46a198a1f940cae269d7793b5164",
+   "bytes": 5520,
+   "source": "frontend/src/pages/insp2/SpecificTab.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/insp2/WoaInMeeting.jsx",
+   "sha256": "92ce7808fe4db121cdaeaad5a7ab0075df3cf2b7a1cc9f260ce6c38c592ec2ad",
+   "bytes": 3961,
+   "source": "frontend/src/pages/insp2/WoaInMeeting.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/insp2/specGroups.js",
+   "sha256": "ac1db852c63f3e885528bf9b69a3c9afaeb3371ddfc4b6048ca8522b6e18ebd5",
+   "bytes": 1938,
+   "source": "frontend/src/pages/insp2/specGroups.js"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/p5/Present.jsx",
+   "sha256": "94016001b5a2e771d900e976327ada58268df6fbdf459299f116be798076ad4a",
+   "bytes": 20949,
+   "source": "frontend/src/pages/p5/Present.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/p5/Stage.jsx",
+   "sha256": "51632f7e83310d43a49a539ef9b0771d7793a5451419e05b3cab381959f686d9",
+   "bytes": 23771,
+   "source": "frontend/src/pages/p5/Stage.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/p5/Tv.jsx",
+   "sha256": "4d0645080872a80001333d31ec9f369551cc95d78e5bd633b3ecd671023a8f62",
+   "bytes": 5026,
+   "source": "frontend/src/pages/p5/Tv.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/p5/YourFlat.jsx",
+   "sha256": "57f852f272ace1326e453281329344cda458c2e5c3ca9e8992e1c1408cdebee6",
+   "bytes": 16224,
+   "source": "frontend/src/pages/p5/YourFlat.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/p6/CustomiseChapter.jsx",
+   "sha256": "4fd99494299c087a4c2f9ebd11c5446273046477e7fef20a4be642af966ec961",
+   "bytes": 10743,
+   "source": "frontend/src/pages/p6/CustomiseChapter.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/p6/FitViews.jsx",
+   "sha256": "3785ff78a3ebe03e54b294bf808868436710ea45ab5ee98e58e014c32131b60f",
+   "bytes": 12183,
+   "source": "frontend/src/pages/p6/FitViews.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/p6/InDesignChapter.jsx",
+   "sha256": "8e9a3e0958a8487557a8f1e7a828c7cef6473413199b7f354ee77f6fdb68c8ab",
+   "bytes": 29591,
+   "source": "frontend/src/pages/p6/InDesignChapter.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/p6/Pres3.jsx",
+   "sha256": "0dcbd29b4450e3a92e39d19f1e2c543110280e023bbfa5f84ed64d3f607a8a32",
+   "bytes": 16990,
+   "source": "frontend/src/pages/p6/Pres3.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/p6/Woa.jsx",
+   "sha256": "88e51927513648ab7042d23021007a59c3315bd40645d2bc49d619e65b3e4dfa",
+   "bytes": 16275,
+   "source": "frontend/src/pages/p6/Woa.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/p6/common.jsx",
+   "sha256": "309b7ff5f982be5a7919468cea1578510c7667ec973989304670f96305ac6fff",
+   "bytes": 4723,
+   "source": "frontend/src/pages/p6/common.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/p7/ColoursChapter.jsx",
+   "sha256": "00d3eb63883692d26873172192840b26e9b21d81b85dd663d42a93e56032063a",
+   "bytes": 5663,
+   "source": "frontend/src/pages/p7/ColoursChapter.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/p7/MoodboardsChapter.jsx",
+   "sha256": "6f4840c7f570a20f19d20e8974c320532577522f1021a4e0a86119f86c263056",
+   "bytes": 11631,
+   "source": "frontend/src/pages/p7/MoodboardsChapter.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/p7/ReviewChapter.jsx",
+   "sha256": "998b73a251a62f9e83bbea982f3a7ff18fe0409407f751e8ef71355c665ba3cc",
+   "bytes": 12607,
+   "source": "frontend/src/pages/p7/ReviewChapter.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/p7/ReviewItems.jsx",
+   "sha256": "396d577a6617bb7d3f7d2ea1696f6dd50ec7e645c11c4e0ecf8e6f23a6d7a3de",
+   "bytes": 2639,
+   "source": "frontend/src/pages/p7/ReviewItems.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/p8/Collage.jsx",
+   "sha256": "3f0161e5fe46e65388cbb5b54c02a81074004cd5246e55c81d68a6f77f645423",
+   "bytes": 11584,
+   "source": "frontend/src/pages/p8/Collage.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/pool1/PoolTab.jsx",
+   "sha256": "75eb1560849c52d9651242f6ba1a76eab529f066cd7d31cfb372bfd6e308d196",
+   "bytes": 9199,
+   "source": "frontend/src/pages/pool1/PoolTab.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/studio/VibeSources.jsx",
+   "sha256": "519921983405837804606ef867362caa0606c6a1fc06d262328e7d20c83e6957",
+   "bytes": 4697,
+   "source": "frontend/src/pages/studio/VibeSources.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vibe1/HomeVibe.jsx",
+   "sha256": "310db927a097b012de45c654322c4053f8b9b8e8cbf42fbc249af87f49d15c1c",
+   "bytes": 9441,
+   "source": "frontend/src/pages/vibe1/HomeVibe.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/VeenaVatika.jsx",
+   "sha256": "87f70b1f9126397b2e06084cc6f444402282119f7a6b2fe2604010673f89f034",
+   "bytes": 6883,
+   "source": "frontend/src/pages/vv/VeenaVatika.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/VvModel.jsx",
+   "sha256": "d5186b97477acf97fa26fe909ef32ed114a49050224ee4265aa03415c7a33be4",
+   "bytes": 12600,
+   "source": "frontend/src/pages/vv/VvModel.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/VvPdf.jsx",
+   "sha256": "95aefc9a372fb41226bf0650cb60c925e3cba155b9bdac69c0625fbce0a9db56",
+   "bytes": 11080,
+   "source": "frontend/src/pages/vv/VvPdf.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/VvTower.jsx",
+   "sha256": "5840a6eaea15b9ca97c79ce73e50f00b3e85bf261b8dd5e8f9c5199b117e1a3e",
+   "bytes": 9561,
+   "source": "frontend/src/pages/vv/VvTower.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/boards.jsx",
+   "sha256": "b78b5695b88fcd9549512c7d9499682050a55459533a1873c1f1f122d7d9f224",
+   "bytes": 9578,
+   "source": "frontend/src/pages/vv/boards.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/categories.jsx",
+   "sha256": "642482473d32225b7370bc5a88f5010ea5580da242a1a7f23483fa57e4e2a8e1",
+   "bytes": 8214,
+   "source": "frontend/src/pages/vv/categories.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/copy1.jsx",
+   "sha256": "0df441268e40f2f960054352e36fb57ec0f7631f66c7c2559e8105639420c2c0",
+   "bytes": 19193,
+   "source": "frontend/src/pages/vv/copy1.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/custParts.jsx",
+   "sha256": "f1c2ea38a8fdc0c747019dbf884153e10d8b3cacfc6963d2f1a3e79dc0111f18",
+   "bytes": 10267,
+   "source": "frontend/src/pages/vv/custParts.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/fix1Parts.jsx",
+   "sha256": "e4e2bb007ca913d74f3c4c8b3eb6059af9eea360fb6d51d87efa4c3c0abd2c8f",
+   "bytes": 5900,
+   "source": "frontend/src/pages/vv/fix1Parts.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/flats.jsx",
+   "sha256": "2f2e389def1f8d1aa1559e16cc0361907afbe407c2dce45e0d1a47e6f30926b3",
+   "bytes": 9947,
+   "source": "frontend/src/pages/vv/flats.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/galStudio.jsx",
+   "sha256": "4b64475518c9f2fe7237d54e4170885dfa02686fb3ba42e3d0a24aafc84353b5",
+   "bytes": 12088,
+   "source": "frontend/src/pages/vv/galStudio.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/ind2Parts.jsx",
+   "sha256": "afe9ef8ea0295653be3503006d22154d27b9bc5bea9a9b700c6c6769752d11fe",
+   "bytes": 1962,
+   "source": "frontend/src/pages/vv/ind2Parts.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/kit.jsx",
+   "sha256": "522fb37bc784eadebb6dd2bce477af6b066e4b3e71d37d5bb4c309313d1f1f78",
+   "bytes": 7780,
+   "source": "frontend/src/pages/vv/kit.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/models.jsx",
+   "sha256": "65fd5451e4d6edbd97cfe969a1e3178043f530e889848f6ce4be15293bca41a4",
+   "bytes": 3588,
+   "source": "frontend/src/pages/vv/models.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/patternRows.jsx",
+   "sha256": "983d09f26a7dd0eb303f209a6d6eea42ade4f6beb28512ce7adb98010c6d7321",
+   "bytes": 4992,
+   "source": "frontend/src/pages/vv/patternRows.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/patterns.jsx",
+   "sha256": "993e96f86c0398b5df425708750ab452c47836d11783a12b05bc045c8b971162",
+   "bytes": 9226,
+   "source": "frontend/src/pages/vv/patterns.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/pdfDrop.jsx",
+   "sha256": "4ec39539547094f7222e2b6bb68a7ae2d7291499caf04ceecb47f8375cd6f808",
+   "bytes": 3614,
+   "source": "frontend/src/pages/vv/pdfDrop.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/pdfPage.jsx",
+   "sha256": "87867b949cb7a4d120a9f7df04d31ec52e30904ded3d4ddcc0b26857cb2eb237",
+   "bytes": 4134,
+   "source": "frontend/src/pages/vv/pdfPage.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/pdfParts.jsx",
+   "sha256": "6b5658b7b40bc2975ab174830def0cfbd3fc804e66654c44d8dcbfd312847770",
+   "bytes": 8385,
+   "source": "frontend/src/pages/vv/pdfParts.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/productParts.jsx",
+   "sha256": "03525d72401df0a55b7a854e6380797af8cdf8f2190aab95139599a18fd0871d",
+   "bytes": 11751,
+   "source": "frontend/src/pages/vv/productParts.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/products.jsx",
+   "sha256": "813816dd91c8eb304f57d7f55579d1d433d1e9e90bb1d8123479ae6ee888095e",
+   "bytes": 5387,
+   "source": "frontend/src/pages/vv/products.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/spaces.jsx",
+   "sha256": "fb3e632cac4aed068e2c72fc792df027c93a895856968486ea92a727d271d33b",
+   "bytes": 5945,
+   "source": "frontend/src/pages/vv/spaces.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/pages/vv/vv.css",
+   "sha256": "6c443b747ec6ab260e52402be51e35aad4e69f135099b5a6e30141f87860365c",
+   "bytes": 3003,
+   "source": "frontend/src/pages/vv/vv.css"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/BookDraft.jsx",
+   "sha256": "f76d19853ecdd00cdb9e859d8f930409badbbd5203f5939d846e7cefe2a7c302",
+   "bytes": 13192,
+   "source": "frontend/src/present2/BookDraft.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/ChooseHub.jsx",
+   "sha256": "c96ee3954560714aadcdfdcbc92141600ea3b7ce5f764c8737ed4bfbafa2f523",
+   "bytes": 15574,
+   "source": "frontend/src/present2/ChooseHub.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/GalleryHome.jsx",
+   "sha256": "318e6d37f04edac4a2706a8013db66bd55ac9579d7114119e9f55e548eaa34de",
+   "bytes": 8512,
+   "source": "frontend/src/present2/GalleryHome.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/HeartHub.jsx",
+   "sha256": "b8d10d2b9ca551106175c9d0eae1ea32461b0bbeeede608a7b879021b806536a",
+   "bytes": 16750,
+   "source": "frontend/src/present2/HeartHub.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/HomeDetails.jsx",
+   "sha256": "c048b31742da178bbbe558d7b9bd3319be0e3429f09183dc3b7f62b5e13c024f",
+   "bytes": 4031,
+   "source": "frontend/src/present2/HomeDetails.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/InDesignShell.jsx",
+   "sha256": "ab9e28b75a7fa22e108986022f446b5fcec82118d05410e82fd684519d1875fb",
+   "bytes": 4899,
+   "source": "frontend/src/present2/InDesignShell.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/InspirationShell.jsx",
+   "sha256": "e895213c5550b83535aebe037d6d9f6836207f48299446cfee73f1d3a1cf5b1a",
+   "bytes": 13104,
+   "source": "frontend/src/present2/InspirationShell.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/InspoBrowse.jsx",
+   "sha256": "9bfff0b576e9e6f48859e03aba2d0567d4cddf1a160c854878783d00e70547cd",
+   "bytes": 11443,
+   "source": "frontend/src/present2/InspoBrowse.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/JewelStore.jsx",
+   "sha256": "ae917c681858cee4646dce8a8339d2102fc732c9f3cb27d505d0c168beb80cae",
+   "bytes": 12087,
+   "source": "frontend/src/present2/JewelStore.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/PicksStrip.jsx",
+   "sha256": "8bf4cb52149cbe335d5c4d9d869b684af080da686dd20862ef8411886b33a469",
+   "bytes": 2486,
+   "source": "frontend/src/present2/PicksStrip.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/PlansInline.jsx",
+   "sha256": "b704c6f308789f558fc75a5a876defcf9478299a4d7e77e22b4e017263b4988a",
+   "bytes": 9615,
+   "source": "frontend/src/present2/PlansInline.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/RoomHeart.jsx",
+   "sha256": "0ba49c1946648ecf41173562a650889f3b6b00234561dc9e2aa797c0d4a390df",
+   "bytes": 8752,
+   "source": "frontend/src/present2/RoomHeart.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/RoomPlan.jsx",
+   "sha256": "259506fb5119225388cf1a148c059a5f26a16e6b5e666a1aa72f71e579720ab5",
+   "bytes": 8706,
+   "source": "frontend/src/present2/RoomPlan.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/Stage.jsx",
+   "sha256": "f9539b05b6af58ec1df0d1706445b81c620eab6c58ce2b80c463421802e8a1b7",
+   "bytes": 2749,
+   "source": "frontend/src/present2/Stage.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/TvGallery.jsx",
+   "sha256": "30e3ab762ea30938443a196cdb39b6051de659fedea65ef9800aff9c3baa1fda",
+   "bytes": 1592,
+   "source": "frontend/src/present2/TvGallery.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/TvHub.jsx",
+   "sha256": "91bc1fba24e13407b19e122148d6015b153a7c4074495efe892546102a02636f",
+   "bytes": 3551,
+   "source": "frontend/src/present2/TvHub.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/TvInspo.jsx",
+   "sha256": "a7dcc0a657bfd2ccce3f4f36ff1992352edea9fce836545d264433cb383882de",
+   "bytes": 2172,
+   "source": "frontend/src/present2/TvInspo.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/TvJewels.jsx",
+   "sha256": "5dae7687b70564f4eca906d544a9e7a8b2beefb9a0f6bd88b96719d731fee3c7",
+   "bytes": 2868,
+   "source": "frontend/src/present2/TvJewels.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/VvSummary.jsx",
+   "sha256": "f5d717554577eabc75bb31a63b9d3cb2b0f1bdfc7dd0dd8a74247afced8394f3",
+   "bytes": 4485,
+   "source": "frontend/src/present2/VvSummary.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/Welcome.jsx",
+   "sha256": "6c474b893cbc6a8bfea381e03df1032d484f7bae73f36d1bb5e0c4884facd5ef",
+   "bytes": 4706,
+   "source": "frontend/src/present2/Welcome.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/backstack.jsx",
+   "sha256": "fd57059b0c6c9b80e013e90de6a73a1e3a1f6cf827596d31cbc779b3bc9774b3",
+   "bytes": 3251,
+   "source": "frontend/src/present2/backstack.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/cards/Card.jsx",
+   "sha256": "8b8c22e28752552910e2e36c8a96b36c3e4093270f2f3fc2c944c1c030d75b52",
+   "bytes": 11936,
+   "source": "frontend/src/present2/cards/Card.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/cards/CardGrid.jsx",
+   "sha256": "3de96a4f862995fe730558ed326da500f1c7041d0bb3263a498e4ce0e2db9aae",
+   "bytes": 4825,
+   "source": "frontend/src/present2/cards/CardGrid.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/cards/HeartSheet.jsx",
+   "sha256": "6b8c1a1447884b52cf0782df8ec776d713a24214466208bf45f708948d666504",
+   "bytes": 4966,
+   "source": "frontend/src/present2/cards/HeartSheet.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/dream/DreamFile.jsx",
+   "sha256": "d43d8d6a3b9d67f980e572ec976d33744e1931fe620fef129038074705912e80",
+   "bytes": 8419,
+   "source": "frontend/src/present2/dream/DreamFile.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/dream/DreamPanel.jsx",
+   "sha256": "9562707f55b46d6cb1c006ec0257a68b8f387f1d7c43c7273582853493168312",
+   "bytes": 11154,
+   "source": "frontend/src/present2/dream/DreamPanel.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/dream/DreamReview.jsx",
+   "sha256": "6993302bdff7826da0600b7a1f9c8f69890e4136f14461fe88542ef5360cdc07",
+   "bytes": 10663,
+   "source": "frontend/src/present2/dream/DreamReview.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/notes/ItemNote.jsx",
+   "sha256": "36d80be4805537ca232ae8d83e6c477fc1841b5744c9b700a275d5f5dd276aaa",
+   "bytes": 4638,
+   "source": "frontend/src/present2/notes/ItemNote.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/notes/NotesButton.jsx",
+   "sha256": "db84e62b88911184a8ee9af0c052cccc3b32ff153ac4cfec94af8ba0ed79b878",
+   "bytes": 1464,
+   "source": "frontend/src/present2/notes/NotesButton.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/notes/NumberedList.jsx",
+   "sha256": "669eb0d3bec0e29aec3af29270dc7262a21670d855af780a84104e1abd6e987b",
+   "bytes": 5676,
+   "source": "frontend/src/present2/notes/NumberedList.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/notes/StepNotesPanel.jsx",
+   "sha256": "a19fcfaa50e50eda913c1c9c35043feaa202f5cc9307d1c305f0e679737ebf28",
+   "bytes": 4789,
+   "source": "frontend/src/present2/notes/StepNotesPanel.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/notes/StepNotesSummary.jsx",
+   "sha256": "db0bab6a02ac14ba09f782cff479297eeead7a95024ee8d94850538170a43206",
+   "bytes": 839,
+   "source": "frontend/src/present2/notes/StepNotesSummary.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/notes/SummaryNotes.jsx",
+   "sha256": "721f93517efcf43805c4fd9fcf75d6ebc64589429c4cfe324eb2d377ccc9e873",
+   "bytes": 9573,
+   "source": "frontend/src/present2/notes/SummaryNotes.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/notes/notes2.js",
+   "sha256": "4573bcf64d739290ce1be39531165ba47be37fe86f34a1f8b813c2efa2b949ef",
+   "bytes": 4355,
+   "source": "frontend/src/present2/notes/notes2.js"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/vibe/BoardDetail.jsx",
+   "sha256": "3385f1d0cd4a70fcc7f55f71d1de923b00703332e8050fed922c3525e34fde10",
+   "bytes": 8317,
+   "source": "frontend/src/present2/vibe/BoardDetail.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/vibe/HomeBoards.jsx",
+   "sha256": "ce4018561c7947db61ee1f94114c6cb86656a1bce30a5107ff890e159e44a8ae",
+   "bytes": 7361,
+   "source": "frontend/src/present2/vibe/HomeBoards.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/vibe/ProductTile.jsx",
+   "sha256": "4884d8362a32a4049e7245581e9524c0c83c42ff4f9bc8c7852d6aee04d96921",
+   "bytes": 2502,
+   "source": "frontend/src/present2/vibe/ProductTile.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/vibe/ShowAll.jsx",
+   "sha256": "4dc9fd62d118e68656d9782afb89a2b9eeaba3b3c56b36ba6ad709837a1b0d8d",
+   "bytes": 5399,
+   "source": "frontend/src/present2/vibe/ShowAll.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/vibe/TvVibe.jsx",
+   "sha256": "99cebddda2d576419a2433fd810a8a2e947ef038ad54c0167743c55e26bb08a4",
+   "bytes": 3702,
+   "source": "frontend/src/present2/vibe/TvVibe.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/vibe/UsePicker.jsx",
+   "sha256": "e79e957e36c129699e4b144116aea247ed03d3c89f46bc77097790f96a7dd012",
+   "bytes": 4696,
+   "source": "frontend/src/present2/vibe/UsePicker.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/vibe/VibeBoard.jsx",
+   "sha256": "b5ff34db6d361459b86d0bc24f10345614c66c13ca1d4b34cdfd0fa9198af0f1",
+   "bytes": 7722,
+   "source": "frontend/src/present2/vibe/VibeBoard.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/vibe/VibeCard.jsx",
+   "sha256": "fb77d41951a185ac9a100f2100aade9d89372481d26d07e247ba744924357c0f",
+   "bytes": 3026,
+   "source": "frontend/src/present2/vibe/VibeCard.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/vibe/VibeFilters.jsx",
+   "sha256": "bcaee215c5aa297233c7a903b1b86dcb40fd16ffc4cde3c523c9d64c40fd3f23",
+   "bytes": 5271,
+   "source": "frontend/src/present2/vibe/VibeFilters.jsx"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/vibe/icons.js",
+   "sha256": "2abc828aaadbd3781ba4da31d7e7493c9c53f0af5349fd32cfc4adef17ee57eb",
+   "bytes": 1548,
+   "source": "frontend/src/present2/vibe/icons.js"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/src/present2/vibe/useBelowBar.js",
+   "sha256": "0faf86826c3df48c89ff408bf73c8359ccaa4338e11a392201074dea26b14c4d",
+   "bytes": 679,
+   "source": "frontend/src/present2/vibe/useBelowBar.js"
+  },
+  {
+   "path": "vv-presentation-module/code/frontend/tailwind.config.js",
+   "sha256": "d59b0791acf1cdb6445e232d1aee2e7b0b008690641c2248b4aebab78a17cf33",
+   "bytes": 2642,
+   "source": "frontend/tailwind.config.js"
+  },
+  {
+   "path": "vv-presentation-module/docs/01-concept.md",
+   "sha256": "a43ec87c6c19a9ff95d758f67e37a91cee97e882d3832aa7851598f92d5a727c",
+   "bytes": 8139,
+   "source": "scripts/pkg1_docs/01-concept.md"
+  },
+  {
+   "path": "vv-presentation-module/docs/02-design-system.md",
+   "sha256": "3ce9e7fd1a3f481be0dfe23285e8ada4db22c8f041de070084034c9fa6fbf98f",
+   "bytes": 3227,
+   "source": "scripts/pkg1_docs/02-design-system.md"
+  },
+  {
+   "path": "vv-presentation-module/docs/03-data-model.md",
+   "sha256": "5f0796a705c6ca24e80980c58deb5b447674b1381241fd4fbfb65660a8ebb157",
+   "bytes": 5622,
+   "source": "scripts/pkg1_docs/03-data-model.md"
+  },
+  {
+   "path": "vv-presentation-module/docs/04-measurements.md",
+   "sha256": "1e1146b4115c67b1ba679cffdfff1c0e3656c6471d6e0b39f416966083af4e1d",
+   "bytes": 1259,
+   "source": "scripts/pkg1_docs/04-measurements.md"
+  },
+  {
+   "path": "vv-presentation-module/docs/05-roles-privacy.md",
+   "sha256": "073ac01fbf57b3d93f3fa8474b9fa67e5b5482bed21f7bd7c02dad04d5a219a5",
+   "bytes": 2043,
+   "source": "scripts/pkg1_docs/05-roles-privacy.md"
+  },
+  {
+   "path": "vv-presentation-module/docs/06-staff-setup.md",
+   "sha256": "6a361499c5501d9198197a090363591465715e2f968625b8fa4843257b49fe3d",
+   "bytes": 9457,
+   "source": "scripts/pkg1_docs/06-staff-setup.md"
+  },
+  {
+   "path": "vv-presentation-module/docs/07-meeting-and-tv.md",
+   "sha256": "32820821ddc560d739d652a9449b816573c8e2dbd119fa2aa9ffcc2adebd3ba1",
+   "bytes": 5665,
+   "source": "scripts/pkg1_docs/07-meeting-and-tv.md"
+  },
+  {
+   "path": "vv-presentation-module/docs/08-hearts-to-book.md",
+   "sha256": "8d5d3e11f6b6eef26c8b4be65634916ae5818237979514ccf64002dd741aec85",
+   "bytes": 6083,
+   "source": "scripts/pkg1_docs/08-hearts-to-book.md"
+  },
+  {
+   "path": "vv-presentation-module/docs/09-chapters.md",
+   "sha256": "d9d3664f64e3ba4f52d96eda68b6e0f4f9cd2b9348f6e2d2bf0bb9599ac51445",
+   "bytes": 36594,
+   "source": "scripts/pkg1_docs/09-chapters.md"
+  },
+  {
+   "path": "vv-presentation-module/docs/10-business-rules.md",
+   "sha256": "951453c126c1b8fbb407c17557f9fccd8ad8d3d1349dd9858a3021e87cb3d667",
+   "bytes": 11378,
+   "source": "scripts/pkg1_docs/10-business-rules.md"
+  },
+  {
+   "path": "vv-presentation-module/docs/closure.md",
+   "sha256": "dbce7be18dae6d1ae336f8512429b451bd2c9fe32fd92972fe681716b85fafb4",
+   "bytes": 4020,
+   "source": null
+  },
+  {
+   "path": "vv-presentation-module/docs/integration.md",
+   "sha256": "59113849ea5807bf4d77d1dbcced60f2a0f9a662b5d923ca119bbc94beaaecb5",
+   "bytes": 4613,
+   "source": "scripts/pkg1_docs/integration.md"
+  },
+  {
+   "path": "vv-presentation-module/docs/run.md",
+   "sha256": "a2570c1ac33797b02a0bb7eacd7f8b0df5b165441d153ba38ea93b91f6ad243d",
+   "bytes": 2453,
+   "source": "scripts/pkg1_docs/run.md"
+  }
+ ]
+}
